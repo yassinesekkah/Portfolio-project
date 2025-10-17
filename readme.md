@@ -1,4 +1,4 @@
-# DevPortfolio — [Ton Nom]
+# DevPortfolio — [Yassine Sekkah]
 
 **Projet** : Conversion d'une maquette Figma en site web responsive (HTML & CSS)  
 **Rôle** : Développeur Front-End  
@@ -16,17 +16,14 @@ Ce projet consiste à transformer une maquette Figma en un site web responsive e
 - Page **À propos** : présentation, compétences (barres de progression animées), technologies maîtrisées.  
 - Page **Projets** : cartes projets avec description, technologies, liens démo & code.  
 - Page **Contact** : infos (email, téléphone, localisation) + formulaire fonctionnel (nom, email, message).  
-- Navigation fixe et responsive (mobile / tablette / desktop).  
-- Animations au défilement (scroll animations).  
+- Navigation fixe et responsive (mobile  / desktop).    
 - Conformité W3C (validator) et structure HTML/CSS claire.
 
 ---
 
 ## Tech stack
 - HTML5
-- CSS3 (Flexbox / Grid) — mobile-first recommandé
-- Optionnel : petite JS pour le formulaire, navigation mobile et animations (vanilla JS ou AOS / IntersectionObserver)
-- Hébergement : GitHub Pages
+- CSS3 (Flexbox) — 
 
 ---
 
