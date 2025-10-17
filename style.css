@@ -1,0 +1,647 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #FF6B35, #F7931E);
+    font-family: 'Inter', sans-serif;
+    background-size: 100%;
+    color: #FFFFFF;
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #2C3E50;
+    z-index: 1000;
+}
+
+nav .container {
+    max-width: 1920px;
+    padding: 1.5rem 3rem;
+
+}
+
+.menu-toggle {
+    display: none;
+}
+
+#navMenu {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 32px;
+}
+
+#navMenu li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 25.6px;
+}
+
+#navMenu li a:hover {
+    color: #FF6B35;
+}
+
+#Accueil {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+
+    text-align: center;
+
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+
+}
+
+.hero-image img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    font-weight: 600;
+}
+
+.hero-text h4 {
+    font-size: 22.7px;
+    font-weight: 100;
+}
+
+.hero-text p {
+    max-width: 1000px;
+    font-size: 16.2px;
+    line-height: 1.6;
+    margin: 1rem 0 2rem 0;
+}
+
+.button {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.button a {
+    display: inline-block;
+    padding: 0.6rem 1.5rem;
+    border: 2px solid white;
+    border-radius: 30px;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 300;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button a:hover {
+    background-color: white;
+    color: #FF6B35;
+    transform: translate(-2px);
+}
+
+.hero-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.hero-button a {
+    display: inline-block;
+    padding: 0.6rem 1.5rem;
+    border: 2px solid white;
+    border-radius: 30px;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 300;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero-button a:hover {
+    background-color: white;
+    color: #FF6B35;
+    transform: translate(-2px);
+}
+
+#about {
+    display: flex;
+    flex: 2;
+    justify-content: center;
+    align-items: center;
+    gap: 10rem;
+    margin: 0rem 3rem;
+    padding: 3rem;
+    min-height: 100vh;
+}
+
+.projectImageEtContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 3rem;
+    padding: 1rem;
+}
+
+.projectTextEtButton {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.about-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.competences-items {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+
+}
+
+.languagesItems {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-bottom: 2rem;
+}
+
+.competencesItems {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+}
+
+.softskillsItems {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+#aboutBeforTitle {
+    font-size: 26px;
+}
+
+#aboutTitle {
+    font-size: 56px;
+}
+
+#aboutParagraphe {
+    font-size: 20px;
+}
+
+.competencesItems {
+    display: inline-block;
+    padding: 1.5rem 3rem;
+    border: 0.5px solid white;
+    border-radius: 19px;
+    background-color: #FD9B33;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+
+
+}
+
+.competencesItems h4 {
+    font-size: 24px;
+}
+
+.competencesItems p {
+    font-size: 19px;
+}
+
+.projectsAllPage {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.sidesProjectPage {
+    display: flex;
+    justify-content: center;
+    align-items: top;
+
+    gap: 3rem;
+    margin: 0rem 3rem;
+    padding: 3rem;
+    min-height: 100vh;
+}
+
+.projectContent img {
+    width: 310.26px;
+    height: 206.84px;
+    border-radius: 45%;
+    object-fit: fill;
+    border: 1px solid white;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.projetectNumbre p {
+    font-size: 21px;
+    font-weight: 500;
+}
+
+.projetectNumbre h4 {
+    font-size: 40px;
+}
+
+.projectTextEtButton span {
+    font-size: 16px;
+}
+
+.technoContent {
+    display: flex;
+    gap: 2rem;
+}
+
+.htmlPart {
+    display: flex;
+    align-items: center;
+}
+
+.cssPart {
+    display: flex;
+    align-items: center;
+}
+
+.technoPart {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.technoPart h4 {
+    font-size: 21px;
+    font-weight: 500;
+}
+
+.technoPart img {
+    width: 30px;
+    height: 30px;
+}
+
+.technoPart p {
+    font-size: 15px;
+}
+
+.contacAllPage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 7rem;
+    margin: 0rem 3rem;
+    padding: 3rem;
+    min-height: 100vh;
+
+}
+
+.contactLeftSide {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+#ContactName {
+    font-size: 25.6px;
+    font-weight: 600;
+}
+
+.ContactInfo {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.contactImage img {
+    width: 350px;
+    height: 350px;
+    border-radius: 40%;
+    border: 3px solid white;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    object-position: center;
+}
+
+.ContactInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.contactRightSide {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 0 2rem;
+}
+
+.contactRightSide h1 {
+    font-size: 46px;
+    font-weight: 500;
+}
+
+.contactRightSide p {
+    font-size: 16px;
+    font-weight: 200;
+}
+
+.contactBoxPart {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    width: 100%;
+    max-width: 500px;
+}
+
+.contactBoxPart input,
+.contactBoxPart textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1px solid white;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+textarea {
+    height: 150px;
+    width: 100%;
+}
+
+.contactBoxPart input:focus,
+.contactBoxPart textarea:focus {
+    border-color: #FD9B33;
+    background-color: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 10px rgba(253, 155, 51, 0.4);
+}
+
+.contactBoxPart input::placeholder,
+.contactBoxPart textarea::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.contactBox {
+    display: inline-block;
+    padding: 1rem 2rem;
+    border: 0.5px solid white;
+    border-radius: 19px;
+    background-color: #FD9B33;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.contactBoxPart button {
+    padding: 0.8rem 1.5rem;
+    background-color: #F77C1D;
+    border: none;
+    border-radius: 10px;
+    color: #FFFFFF;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contactBoxPart button:hover {
+    background-color: #FFFFFF;
+    color: #FD9B33;
+    transform: translateY(-2px);
+}
+
+.boxPart {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+footer {
+
+    bottom: 0;
+    width: 100%;
+    background-color: #2C3E50;
+    text-align: center;
+    padding: 1.5rem 3rem;
+}
+
+footer p {
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 25.6px;
+}
+
+#menuToggle {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    #menuToggle {
+        display: none;
+    }
+
+    #navMenu {
+        display: none;
+        flex-direction: column;
+        background-color: #2C3E50;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        padding: 1rem 0;
+        text-align: center;
+        gap: 5px;
+    }
+
+    .menu-toggle {
+        display: block;
+        cursor: pointer;
+        color: white;
+        font-size: 24px;
+
+    }
+
+    #menuToggle:checked+label+#navMenu {
+        display: flex;
+    }
+
+    #navMenu li a {
+        font-size: 14px;
+    }
+
+    nav .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 2rem;
+        position: relative;
+    }
+
+    #navMenu li {
+        text-align: center;
+        margin: 0.5rem 0;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .hero-text h4 {
+        font-size: 18px;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+        padding: 0 1rem;
+    }
+
+    .hero-image img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .button a {
+        font-size: 14px;
+        padding: 0.5rem 1rem;
+    }
+
+    #about {
+        flex-direction: column;
+        gap: 2rem;
+        margin: 0 1rem;
+        padding: 2rem 1rem;
+        text-align: center;
+    }
+
+    .about-content,
+    .competences-items {
+        flex: none;
+        width: 100%;
+    }
+
+    .competencesItems {
+        padding: 1rem 1.5rem;
+    }
+
+    #aboutTitle {
+        font-size: 36px;
+    }
+
+    #aboutParagraphe {
+        font-size: 16px;
+    }
+
+    .sidesProjectPage {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        padding: 3rem;
+        text-align: center;
+        gap: 2rem;
+    }
+
+    .projetectNumbre p {
+        font-size: 19px;
+        font-weight: 500;
+    }
+
+    .projetectNumbre h4 {
+        font-size: 36px;
+    }
+
+    .projectTextEtButton span {
+        font-size: 14px;
+    }
+    .contacAllPage {
+        display: flex;
+        flex-direction: column;
+        gap: 3rem;
+    }
+
+    .contactImage img {
+        width: 200px;
+        height: 200px;
+        border-radius: 40%;
+        border: 3px solid white;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+        object-position: center;
+    }
+    .contactRightSide h1 {
+    font-size: 36px;
+    font-weight: 500;
+}
+.contactRightSide p {
+    font-size: 14px;
+    font-weight: 200;
+}
+
+    .technoPart {
+        gap: 1rem;
+    }
+
+    .technoContent {
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+    }
+
+
+    footer {
+        padding: 1rem 1.5rem;
+    }
+
+    footer p {
+        font-size: 12px;
+    }
+}
