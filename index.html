@@ -37,10 +37,10 @@
                         création d'expériences utilisateur exceptionnelles
                     </p>
                     <div class="hero-button">
-                        <a href="#" target="_blank">📧 Email</a>
-                        <a href="#" target="_blank">💼 LinkedIn</a>
-                        <a href="#" target="_blank">🐙 GitHub</a>
-                        <a href="#" target="_blank">📄 CV</a>
+                        <a href="#contact">📧 Email</a>
+                        <a href="https://www.linkedin.com/in/yassine-sekkah-94747238b/" target="_blank">💼 LinkedIn</a>
+                        <a href="https://github.com/yassinesekkah" target="_blank">🐙 GitHub</a>
+                        <a href="#about">📄 CV</a>
                     </div>
                 </div>
             </div>
@@ -48,11 +48,11 @@
         <section id="about">
             <div class="about-content">
                 <div class="about-title">
-                    <p id="aboutBeforTitle">À Propose - <strong><em>YASSINE SEKKAH</em></strong></p>
-                    <p id="aboutTitle"> Je suis <strong><em>Développeur</em></strong></p>
+                    <p class="aboutBeforTitle"><span>À Propose - </span><strong><em>YASSINE SEKKAH</em></strong></p>
+                    <p class="aboutTitle"> Je suis <strong><em>Développeur</em></strong></p>
                 </div>
                 <div>
-                    <p id="aboutParagraphe">Je suis étudiant à <strong>YouCode</strong> – Campus <strong>Nador</strong>,
+                    <p class="leftLine" id="aboutParagraphe">Je suis étudiant à <strong>YouCode</strong> – Campus <strong>Nador</strong>,
                         passionné par le
                         <strong>développement web</strong> et la création d’expériences utilisateur modernes.
                         J’aime apprendre de nouvelles <strong>technologies</strong>, relever des défis techniques
@@ -61,13 +61,13 @@
                         <strong>développeur Full stack</strong> créatif et efficace.
                     </p>
                 </div>
-                <div class="button">
-                    <a href="#">Contact</a>
+                <div class="button bigButton">
+                    <a href="#contact">Contact</a>
                 </div>
             </div>
             <div class="competences-items">
                 <div>
-                    <p id="aboutTitle">Mes <strong><em>Compétences</em></strong></p>
+                    <p class="competenceTitle">Mes <strong><em>Compétences</em></strong></p>
                 </div>
                 <div class="competencesItems">
                     <div class="languagesItems">
@@ -97,7 +97,7 @@
         <section id="projects">
             <div class="projectsAllPage">
                 <div>
-                    <h1 id="aboutTitle">PROJETS</h1>
+                    <p class="competenceTitle""><strong><em>Mes Projets</em></strong></p>
                 </div>
                 <div class="sidesProjectPage">
                     <div class="projectImageEtContent">
@@ -107,12 +107,12 @@
                         <div class="projectTextEtButton">
                             <div class="projetectNumbre">
                                 <p>Projet 1:</p>
-                                <h4>CampusConnect:</h4>
+                                <h4><em>CampusConnect</em></h4>
                             </div>
                             <div>
-                                <span>Site vitrine moderne pour une plateforme de
+                                <p class="leftLineSmall">Site vitrine moderne pour une plateforme de
                                     formation en ligne, présentant les programmes, événements et parcours étudiants.
-                                </span>
+                                </p>
                             </div>
                             <div class="technoPart">
                                 <div>
@@ -132,24 +132,28 @@
                                 </div>
                             </div>
                             <div class="button">
-                                <a href="#">Voir le projet</a>
-                                <a href="#">Code Source</a>
+                                <a href="https://yassinesekkah.github.io/Campus-Connect/" target="_blank">Voir le
+                                    projet</a>
+                                <a href="https://github.com/yassinesekkah/Campus-Connect" target="_blank">Code
+                                    Source</a>
                             </div>
                         </div>
                     </div>
                     <div class="projectImageEtContent">
                         <div class="projectContent">
-                            <img src="Assets/images/projectIMG.png" alt="projet">
+                            <img src="Assets/images/projet2IMG.png" alt="projet">
                         </div>
                         <div class="projectTextEtButton">
                             <div class="projetectNumbre">
-                                <p>Projet 1:</p>
-                                <h4>CampusConnect:</h4>
+                                <p>Projet 2:</p>
+                                <h4><em>Portfolio</em></h4>
                             </div>
                             <div>
-                                <span>Site vitrine moderne pour une plateforme de
-                                    formation en ligne, présentant les programmes, événements et parcours étudiants.
-                                </span>
+                                <p class="leftLineSmall">
+                                    Portfolio personnel – Un site web moderne présentant mon parcours,
+                                    mes compétences et mes projets en développement web,
+                                    conçu pour refléter mon identité et mon style professionnel.
+                                </p>
                             </div>
                             <div class="technoPart">
                                 <div>
@@ -169,8 +173,9 @@
                                 </div>
                             </div>
                             <div class="button">
-                                <a href="#">Voir le projet</a>
-                                <a href="#">Code Source</a>
+                                <a href="#Accueil">Voir le projet</a>
+                                <a href="https://github.com/yassinesekkah/Portfolio-project" target="_blank">Code
+                                    Source</a>
                             </div>
                         </div>
                     </div>
@@ -195,29 +200,70 @@
                     <p>Vous avez un projet, une idée ou une question ?N’hésitez
                         pas à me contacter, je serai ravi d’échanger avec vous.</p>
                     <div class="contactBox">
-                        <div class="contactBoxPart">
-                            <div class="boxPart">
-                                <p>Nom complet:</p>
-                                <input type="text" placeholder="votre nom">
+                        <form action="https://formspree.io/f/mnngrpwv" method="post">
+                            <div class="contactBoxPart">
+                                <div class="boxPart">
+                                    <label for="name">Nome Complet</label>
+                                    <input type="text" id="name" name="name" placeholder="votre nom" required>
+                                </div>
+                                <div class="boxPart">
+                                    <label for="email">Adresse e-mail</label>
+                                    <input type="email" id="email" name="email" placeholder="votre email" required>
+                                </div>
+                                <div class="boxPart">
+                                    <label for="message">Message:</label>
+                                    <textarea id="message" name="message" placeholder="votre message"
+                                        required></textarea>
+                                </div>
+                                <div>
+                                    <button type="submit">Envoyer le message</button>
+                                </div>
+                                <p id="formMessage">✅ Merci ! Nous vous répondrons dans les plus brefs délais.</p>
                             </div>
-                            <div class="boxPart">
-                                <p>Adresse e-mail:</p>
-                                <input type="email" placeholder="votre email">
-                            </div>
-                            <div class="boxPart">
-                                <p>Message:</p>
-                                <textarea placeholder="votre message"></textarea>
-                            </div>
-                            <div>
-                                <button type="submit">Envoyer le message</button>
-                            </div>
-                        </div>
+                        </form>
                     </div>
                 </div>
             </div>
         </section>
-
     </div>
+
+    <script>
+        const form = document.querySelector('.contactBox form');
+        const msg = document.getElementById('formMessage');
+
+        msg.style.display = 'none';
+
+        form.addEventListener('submit', async function (e) {
+            e.preventDefault();
+
+            const data = new FormData(form);
+            const action = form.action;
+
+            try {
+                const response = await fetch(action, {
+                    method: form.method,
+                    body: data,
+                    headers: { 'Accept': 'application/json' }
+                });
+
+                if (response.ok) {
+                    msg.style.display = 'block';
+                    msg.style.color = 'white';
+                    msg.textContent = '✅ Merci ! Nous vous répondrons dans les plus brefs délais.';
+                    form.reset();
+                } else {
+                    msg.style.display = 'block';
+                    msg.style.color = 'red';
+                    msg.textContent = '❌ Une erreur est survenue. Veuillez réessayer plus tard.';
+                }
+            } catch (error) {
+                msg.style.display = 'block';
+                msg.style.color = 'red';
+                msg.textContent = '⚠️ Erreur réseau. Veuillez vérifier votre connexion.';
+            }
+        });
+    </script>
+
 </body>
 <footer>
     <p>© 2025 Yassine Sekkah. Tous droits réservés.</p>

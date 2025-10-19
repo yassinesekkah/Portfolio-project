@@ -111,6 +111,15 @@ nav .container {
     gap: 1rem;
 }
 
+.bigButton a {
+    display: inline-block;
+    padding: 0.6rem 2rem !important;
+    font-size: 26px !important;
+    font-weight: 500 !important;
+    border-radius: 15px !important;
+    margin-left: 2rem;
+}
+
 .button a {
     display: inline-block;
     padding: 0.6rem 1.5rem;
@@ -166,11 +175,12 @@ nav .container {
 }
 
 .projectImageEtContent {
+    flex: 1;
     display: flex;
     flex-direction: column;
     justify-content: center;
     gap: 3rem;
-    padding: 1rem;
+    padding: rem;
 }
 
 .projectTextEtButton {
@@ -190,22 +200,31 @@ nav .container {
     flex: 1;
     display: flex;
     flex-direction: column;
-    gap: 3rem;
+    gap: 1.5rem;
 
 }
 
 .languagesItems {
     display: flex;
     flex-direction: column;
-    gap: 0.8rem;
+    gap: 0.5rem;
     margin-bottom: 2rem;
+}
+
+.competencesItems p {
+    line-height: 1.7;
+    margin-left: 1.2rem;
 }
 
 .competencesItems {
     display: flex;
     flex-direction: column;
-    gap: 2rem;
-
+    display: inline-block;
+    padding: 2rem 3.5rem;
+    border: 0.5px solid white;
+    border-radius: 20px;
+    background-color: #FD9B33;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
 }
 
 .softskillsItems {
@@ -214,35 +233,43 @@ nav .container {
     gap: 0.8rem;
 }
 
-#aboutBeforTitle {
-    font-size: 26px;
-}
-
-#aboutTitle {
-    font-size: 56px;
-}
-
-#aboutParagraphe {
+.aboutBeforTitle {
     font-size: 20px;
 }
 
-.competencesItems {
-    display: inline-block;
-    padding: 1.5rem 3rem;
-    border: 0.5px solid white;
-    border-radius: 19px;
-    background-color: #FD9B33;
-    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+.aboutTitle {
+    font-size: 48px;
+    padding-left: 1.6rem;
 
+}
 
+#aboutParagraphe {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.leftLine {
+    border-left: 2px solid #FFFFFF;
+    padding-left: 40px;
+    margin-left: 30px;
+}
+
+.leftLineSmall {
+    border-left: 2px solid #FFFFFF;
+    padding-left: 20px;
+    margin-left: 30px;
+}
+
+.competenceTitle {
+    font-size: 48px;
 }
 
 .competencesItems h4 {
-    font-size: 24px;
+    font-size: 22px;
 }
 
 .competencesItems p {
-    font-size: 19px;
+    font-size: 17px;
 }
 
 .projectsAllPage {
@@ -251,20 +278,24 @@ nav .container {
     width: 100%;
     justify-content: center;
     align-items: center;
-
+    gap: 1rem;
+    margin-top: 2rem;
 }
 
 .sidesProjectPage {
     display: flex;
-    justify-content: center;
-    align-items: top;
+    flex: 2;
+    align-items: center;
+    gap: 7rem;
+    margin: 0rem 5rem;
 
-    gap: 3rem;
-    margin: 0rem 3rem;
-    padding: 3rem;
     min-height: 100vh;
 }
-
+.projectContent {
+    display: flex;
+   justify-content: center;
+    
+}
 .projectContent img {
     width: 310.26px;
     height: 206.84px;
@@ -272,15 +303,16 @@ nav .container {
     object-fit: fill;
     border: 1px solid white;
     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    
 }
 
 .projetectNumbre p {
-    font-size: 21px;
-    font-weight: 500;
+    font-size: 20px;
 }
 
 .projetectNumbre h4 {
-    font-size: 40px;
+    font-size: 48px;
+    padding-left: 1rem;
 }
 
 .projectTextEtButton span {
@@ -329,7 +361,7 @@ nav .container {
 
     gap: 7rem;
     margin: 0rem 3rem;
-    padding: 3rem;
+    padding: 3rem ;
     min-height: 100vh;
 
 }
@@ -389,9 +421,17 @@ nav .container {
 .contactBoxPart {
     display: flex;
     flex-direction: column;
-    gap: 0.9rem;
+    display: inline-block;
+    border: 0.5px solid white;
+    border-radius: 19px;
+    background-color: #FD9B33;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    gap: 1rem;
     width: 100%;
-    max-width: 500px;
+    max-width: 700px;
+    padding: 1.5rem 2.5rem;
+
+
 }
 
 .contactBoxPart input,
@@ -424,15 +464,6 @@ textarea {
     color: rgba(255, 255, 255, 0.4);
 }
 
-.contactBox {
-    display: inline-block;
-    padding: 1rem 2rem;
-    border: 0.5px solid white;
-    border-radius: 19px;
-    background-color: #FD9B33;
-    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
-}
-
 .contactBoxPart button {
     padding: 0.8rem 1.5rem;
     background-color: #F77C1D;
@@ -442,6 +473,7 @@ textarea {
     font-size: 16px;
     cursor: pointer;
     transition: 0.3s;
+    margin-top: 0.75rem;
 }
 
 .contactBoxPart button:hover {
@@ -454,10 +486,10 @@ textarea {
     display: flex;
     flex-direction: column;
     gap: 0.3rem;
+    padding: 0.5rem 0;
 }
 
 footer {
-
     bottom: 0;
     width: 100%;
     background-color: #2C3E50;
@@ -556,7 +588,7 @@ footer p {
 
     #about {
         flex-direction: column;
-        gap: 2rem;
+        gap: 3rem;
         margin: 0 1rem;
         padding: 2rem 1rem;
         text-align: center;
@@ -566,18 +598,25 @@ footer p {
     .competences-items {
         flex: none;
         width: 100%;
+        gap: 1rem;
     }
 
     .competencesItems {
-        padding: 1rem 1.5rem;
+        padding: 1rem 4rem;
+        text-align: left;
     }
-
-    #aboutTitle {
+    .aboutBeforTitle{
+        font-size: 16px;
+        text-align: left;
+    }
+    .aboutTitle {
         font-size: 36px;
+        text-align: left;
     }
 
     #aboutParagraphe {
-        font-size: 16px;
+        font-size: 15px;
+        text-align: left;
     }
 
     .sidesProjectPage {
@@ -586,9 +625,9 @@ footer p {
         justify-content: center;
         align-items: center;
         width: 100%;
-        padding: 3rem;
+        padding: 1rem;
         text-align: center;
-        gap: 2rem;
+        gap: 5rem;
     }
 
     .projetectNumbre p {
@@ -603,10 +642,12 @@ footer p {
     .projectTextEtButton span {
         font-size: 14px;
     }
+
     .contacAllPage {
         display: flex;
         flex-direction: column;
         gap: 3rem;
+        padding: 3rem 0;
     }
 
     .contactImage img {
@@ -617,14 +658,19 @@ footer p {
         box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
         object-position: center;
     }
+    .contactRightSide{
+        padding: 0 0;
+    }
     .contactRightSide h1 {
-    font-size: 36px;
-    font-weight: 500;
-}
-.contactRightSide p {
-    font-size: 14px;
-    font-weight: 200;
-}
+        font-size: 36px;
+        font-weight: 500;
+        text-align: center;
+    }
+
+    .contactRightSide p {
+        font-size: 14px;
+        font-weight: 200;
+    }
 
     .technoPart {
         gap: 1rem;
@@ -635,8 +681,9 @@ footer p {
         justify-content: center;
         gap: 2rem;
     }
-
-
+    .leftLineSmall{
+        text-align: left;
+    }
     footer {
         padding: 1rem 1.5rem;
     }
